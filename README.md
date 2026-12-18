@@ -12,7 +12,7 @@
 
 ### <picture><img src="icons/shark.png" width="28" alt=""></picture> About me
 
-I'm a math and computer science student at NYU, and I work on computer vision. Right now I'm identifying shark species in underwater video with Professor Lindsay's lab at NYU, and before that I worked on object detection for financial documents at Segmental AI.
+I'm a math and computer science student at NYU, and I work on computer vision. Right now I'm identifying shark species in underwater video at NYU CILVR (Lindsay Lab), and before that I worked on object detection for financial documents at Segmental AI.
 
 The work I like most is applied research, where a model has to hold up on messy real-world data and end up in something people actually use. Outside of that I dive, lift, play chess and harmonium, and still play Pokémon.
 
