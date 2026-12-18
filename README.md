@@ -10,13 +10,13 @@
   <a href="mailto:valaya.choudhary@nyu.edu" title="Email"><img src="icons/email.png" width="40" alt="Email"></a>
 </p>
 
-### <a href="#-about-me"><img src="icons/shark.png" width="28" alt=""></a> About me
+### <picture><img src="icons/shark.png" width="28" alt=""></picture> About me
 
 I'm a math and computer science student at NYU, and I work on computer vision. Right now I'm identifying shark species in underwater video with Professor Lindsay's lab at NYU, and before that I worked on object detection for financial documents at Segmental AI.
 
 The work I like most is applied research, where a model has to hold up on messy real-world data and end up in something people actually use. Outside of that I dive, lift, play chess and harmonium, and still play Pokémon.
 
-### <a href="#-skills"><img src="icons/skills.png" width="28" alt=""></a> Skills
+### <picture><img src="icons/skills.png" width="28" alt=""></picture> Skills
 
 <p>
   <picture><img src="icons/badges/python.png" height="28" alt="Python"></picture>
