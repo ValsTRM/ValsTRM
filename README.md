@@ -19,14 +19,14 @@ The work I like most is applied research, where a model has to hold up on messy 
 ### <a href="#-skills"><img src="icons/skills.png" width="28" alt=""></a> Skills
 
 <p>
-  <a href="#-skills"><img src="icons/skills/python.png" width="40" alt="Python" title="Python"></a>
-  <a href="#-skills"><img src="icons/skills/pytorch.png" width="40" alt="PyTorch" title="PyTorch"></a>
-  <a href="#-skills"><img src="icons/skills/hugging_face.png" width="40" alt="Hugging Face" title="Hugging Face"></a>
-  <a href="#-skills"><img src="icons/skills/vllm.png" width="40" alt="vLLM" title="vLLM"></a>
-  <a href="#-skills"><img src="icons/skills/onnx_runtime.png" width="40" alt="ONNX Runtime" title="ONNX Runtime"></a>
-  <a href="#-skills"><img src="icons/skills/scikit-learn.png" width="40" alt="scikit-learn" title="scikit-learn"></a>
-  <a href="#-skills"><img src="icons/skills/numpy.png" width="40" alt="NumPy" title="NumPy"></a>
-  <a href="#-skills"><img src="icons/skills/java.png" width="40" alt="Java" title="Java"></a>
-  <a href="#-skills"><img src="icons/skills/linux.png" width="40" alt="Linux" title="Linux"></a>
-  <a href="#-skills"><img src="icons/skills/git.png" width="40" alt="Git" title="Git"></a>
+  <picture><img src="icons/badges/python.png" height="28" alt="Python"></picture>
+  <picture><img src="icons/badges/pytorch.png" height="28" alt="PyTorch"></picture>
+  <picture><img src="icons/badges/hugging_face.png" height="28" alt="Hugging Face"></picture>
+  <picture><img src="icons/badges/vllm.png" height="28" alt="vLLM"></picture>
+  <picture><img src="icons/badges/onnx_runtime.png" height="28" alt="ONNX Runtime"></picture>
+  <picture><img src="icons/badges/scikit-learn.png" height="28" alt="scikit-learn"></picture>
+  <picture><img src="icons/badges/numpy.png" height="28" alt="NumPy"></picture>
+  <picture><img src="icons/badges/java.png" height="28" alt="Java"></picture>
+  <picture><img src="icons/badges/linux.png" height="28" alt="Linux"></picture>
+  <picture><img src="icons/badges/git.png" height="28" alt="Git"></picture>
 </p>
