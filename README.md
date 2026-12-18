@@ -1,30 +1,21 @@
 <a href="https://valayac.me"><img src="banner.png" alt="Pixel art of Valaya on a Jersey City pier, looking across the Hudson at the Manhattan skyline at sunrise" width="100%"></a>
 
 <p align="center">
-  <a href="https://valayac.me"><img src="https://img.shields.io/badge/valayac.me-2b3a67?style=flat-square" alt="Website"></a>
-  <a href="https://valayac.me/resume.pdf"><img src="https://img.shields.io/badge/Resume-2b3a67?style=flat-square" alt="Resume"></a>
-  <a href="https://www.linkedin.com/in/valaya-choudhary-500ab916b/"><img src="https://img.shields.io/badge/LinkedIn-2b3a67?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:valaya.choudhary@nyu.edu"><img src="https://img.shields.io/badge/Email-2b3a67?style=flat-square" alt="Email"></a>
+  <a href="https://valayac.me"><img src="icons/website.png" width="32" alt="" title="Website"></a>&nbsp;<a href="https://valayac.me">Website</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://valayac.me/resume.pdf"><img src="icons/resume.png" width="32" alt="" title="Resume"></a>&nbsp;<a href="https://valayac.me/resume.pdf">Resume</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/valaya-choudhary-500ab916b/"><img src="icons/linkedin.png" width="32" alt="" title="LinkedIn"></a>&nbsp;<a href="https://www.linkedin.com/in/valaya-choudhary-500ab916b/">LinkedIn</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:valaya.choudhary@nyu.edu"><img src="icons/email.png" width="32" alt="" title="Email"></a>&nbsp;<a href="mailto:valaya.choudhary@nyu.edu">Email</a>
 </p>
 
-### Now
+### <img src="icons/shark.png" width="28" alt=""> About me
 
-- Identifying shark species in underwater video with Professor Lindsay's lab at NYU (CILVR). A paper is in progress with SharkTrack's lead author.
-- Studying math and computer science at NYU.
+I'm a math and computer science student at NYU, and I work on computer vision. Right now I'm identifying shark species in underwater video with Professor Lindsay's lab at NYU, and before that I worked on object detection for financial documents at Segmental AI.
 
-### Before
+The work I like most is applied research, where a model has to hold up on messy real-world data and end up in something people actually use. Outside of that I dive, lift, play chess and harmonium, and still play Pokémon.
 
-- **Segmental AI** (summer and fall 2026). Built the object detection part of a context graph that lets LLMs work with financial documents.
-- **[CityLine](https://github.com/NeilKhandelwal/Tech-NYU-Buildathon1)**. A 311 phone line that takes complaints in the caller's language. Tech@NYU Buildathon.
-- **[Data center site selection](https://github.com/NeilKhandelwal/BAC-Hackathon)**. Ranked every U.S. county as a site for a 300 MW AI data center. 2nd place at the BAC Hackathon.
-- **[Chess engine](https://github.com/AndrewL1698/aichessathon-bot)**. 2,000+ Elo and top 50 of 500 teams at Optiver's AI Chessathon.
+### <img src="icons/skills.png" width="28" alt=""> Skills
 
-### Toolbox
-
-Python · PyTorch · ONNX Runtime · Hugging Face · vLLM · scikit-learn · NumPy · Java · Linux
-
-### Off the keyboard
-
-Scuba diving, chess, weightlifting, harmonium, Pokémon, Manchester United, and knowing every supertall in New York.
-
-<sub>The banner is a still from <a href="https://valayac.me">valayac.me</a>, where you can walk around the pier.</sub>
+Python · PyTorch · ONNX Runtime · Hugging Face · vLLM · scikit-learn · NumPy · Java · Linux · Git
